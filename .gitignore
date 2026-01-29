@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Testing & API Keys
+test.py
+test*.py
+*_test.py
+api_key.txt
+secrets.json
+
+# IDEs
+.vscode/
+.idea/
